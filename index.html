@@ -4,17 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paperleaf — A calm PDF reader for iPhone and iPad</title>
-<meta name="description" content="Open PDFs from Files and iCloud Drive, highlight what matters, and pick up right where you left off. Free for iPhone and iPad.">
+<meta name="description" content="Paperleaf is a free PDF reader for iPhone and iPad. Open PDFs from Files and iCloud Drive, highlight and search text, and pick up right where you left off. No sign-in.">
+<link rel="canonical" href="https://dhhyuk.github.io/paperleaf/">
+<link rel="alternate" hreflang="en" href="https://dhhyuk.github.io/paperleaf/">
+<link rel="alternate" hreflang="ko" href="https://dhhyuk.github.io/paperleaf/ko/">
+<link rel="alternate" hreflang="x-default" href="https://dhhyuk.github.io/paperleaf/">
 <meta name="theme-color" content="#F6F4EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E1412" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Paperleaf">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://dhhyuk.github.io/paperleaf/">
 <meta property="og:title" content="Paperleaf — A calm PDF reader for iPhone and iPad">
-<meta property="og:description" content="Open PDFs from Files and iCloud Drive, highlight what matters, and pick up right where you left off.">
+<meta property="og:description" content="Paperleaf is a free PDF reader for iPhone and iPad. Open PDFs from Files and iCloud Drive, highlight and search text, and pick up right where you left off. No sign-in.">
 <meta property="og:image" content="https://dhhyuk.github.io/paperleaf/img/icon-512.png">
 <meta name="twitter:card" content="summary">
 <meta name="apple-itunes-app" content="app-id=6849519910">
-<link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="./img/favicon.png">
+<link rel="apple-touch-icon" href="./img/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Paperleaf",
+  "alternateName": "Paperleaf: PDF Reader",
+  "description": "Paperleaf is a free PDF reader for iPhone and iPad. Open PDFs from Files and iCloud Drive, highlight and search text, and pick up right where you left off. No sign-in.",
+  "url": "https://dhhyuk.github.io/paperleaf/",
+  "image": "https://dhhyuk.github.io/paperleaf/img/icon-512.png",
+  "operatingSystem": "iOS 18.0 or later",
+  "applicationCategory": "UtilitiesApplication",
+  "inLanguage": "en",
+  "installUrl": "https://apps.apple.com/app/id6849519910",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
 <style>
   :root {
     --bg: #F6F4EE;
@@ -80,11 +107,11 @@
   .lang {
     display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--surface);
   }
-  .lang button {
-    border: 0; background: none; color: var(--ink-2); font: inherit; font-size: 13px; font-weight: 600;
-    padding: 4px 10px; border-radius: 999px; cursor: pointer;
+  .lang a {
+    color: var(--ink-2); font-size: 13px; font-weight: 600; text-decoration: none;
+    padding: 4px 10px; border-radius: 999px;
   }
-  .lang button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .lang a[aria-current="page"] { background: var(--ink); color: var(--bg); }
   @media (max-width: 640px) { nav .link { display: none; } }
 
   /* Buttons */
@@ -230,14 +257,14 @@
 
 <header id="top">
   <div class="wrap bar">
-    <a class="brand" href="#top"><img src="img/icon-512.png" alt="" width="32" height="32">Paperleaf</a>
+    <a class="brand" href="#top"><img src="./img/icon-512.png" alt="" width="32" height="32">Paperleaf</a>
     <nav>
-      <a class="link" href="#features" data-i18n="navFeatures">Features</a>
-      <a class="link" href="#privacy" data-i18n="navPrivacy">Privacy</a>
-      <a class="link" href="https://dhhyuk.github.io/paperleaf-support/" data-i18n="navSupport">Support</a>
+      <a class="link" href="#features">Features</a>
+      <a class="link" href="#privacy">Privacy</a>
+      <a class="link" href="https://dhhyuk.github.io/paperleaf-support/">Support</a>
       <div class="lang" role="group" aria-label="Language">
-        <button type="button" data-lang="en" aria-pressed="true">EN</button>
-        <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
+        <a href="./" hreflang="en" lang="en" aria-current="page">EN</a>
+        <a href="./ko/" hreflang="ko" lang="ko">한국어</a>
       </div>
     </nav>
   </div>
@@ -246,72 +273,72 @@
 <main>
   <div class="wrap hero">
     <div>
-      <span class="eyebrow" data-i18n="eyebrow">PDF reader for iPhone &amp; iPad</span>
-      <h1 data-i18n-html="h1">Read PDFs <em>the calm way.</em></h1>
-      <p class="lead" data-i18n="lead">Open PDFs from Files and iCloud Drive, highlight what matters, and pick up right where you left off. No sign-in, and no ads while you read.</p>
+      <span class="eyebrow">PDF reader for iPhone &amp; iPad</span>
+      <h1>Read PDFs <em>the calm way.</em></h1>
+      <p class="lead">Open PDFs from Files and iCloud Drive, highlight what matters, and pick up right where you left off. No sign-in, and no ads while you read.</p>
       <div class="cta">
         <a class="btn" href="https://apps.apple.com/app/id6849519910">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1zM5 19a1 1 0 1 0 0 2h14a1 1 0 1 0 0-2H5z"/></svg>
-          <span data-i18n="download">Get it on the App Store</span>
+          <span>Get it on the App Store</span>
         </a>
-        <a class="btn ghost" href="#features" data-i18n="learnMore">See what it does</a>
+        <a class="btn ghost" href="#features">See what it does</a>
       </div>
       <div class="meta">
-        <span data-i18n="metaFree">Free</span>
-        <span data-i18n="metaOS">iPhone &amp; iPad · iOS 18+</span>
-        <span data-i18n="metaLang">17 languages</span>
+        <span>Free</span>
+        <span>iPhone &amp; iPad · iOS 18+</span>
+        <span>17 languages</span>
       </div>
     </div>
     <div class="phones" aria-hidden="true">
-      <div class="phone p1"><img data-shot="iphone/01-recents" alt="" loading="eager"></div>
-      <div class="phone p2"><img data-shot="iphone/12-highlighted" alt="" loading="eager"></div>
-      <div class="phone p3"><img data-shot="iphone/08-search-result" alt="" loading="eager"></div>
+      <div class="phone p1"><img src="./img/iphone-en-01-recents.jpg" alt="" loading="eager"></div>
+      <div class="phone p2"><img src="./img/iphone-en-12-highlighted.jpg" alt="" loading="eager"></div>
+      <div class="phone p3"><img src="./img/iphone-en-08-search-result.jpg" alt="" loading="eager"></div>
     </div>
   </div>
 
   <div class="sources">
     <div class="wrap">
-      <span data-i18n="opensFrom">Opens PDFs from</span>
-      <b data-i18n="srcFiles">Files</b><b>iCloud Drive</b><b data-i18n="srcMail">Mail</b><b>Safari</b><b data-i18n="srcOther">other storage apps</b>
+      <span>Opens PDFs from</span>
+      <b>Files</b><b>iCloud Drive</b><b>Mail</b><b>Safari</b><b>other storage apps</b>
     </div>
   </div>
 
   <section id="features">
     <div class="wrap">
       <div class="head reveal">
-        <h2 data-i18n="featTitle">Everything you need to read. Nothing you don't.</h2>
-        <p data-i18n="featSub">Paperleaf keeps the document front and center, with the tools you actually use within reach.</p>
+        <h2>Everything you need to read. Nothing you don't.</h2>
+        <p>Paperleaf keeps the document front and center, with the tools you actually use within reach.</p>
       </div>
       <div class="features">
         <div class="card reveal">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M12 11v5M9.5 13.5 12 16l2.5-2.5"/></svg></div>
-          <h3 data-i18n="f1t">Open from anywhere</h3>
-          <p data-i18n="f1d">Read PDFs in place from Files, iCloud Drive, and other providers. Connect folders and browse them in the app.</p>
+          <h3>Open from anywhere</h3>
+          <p>Read PDFs in place from Files, iCloud Drive, and other providers. Connect folders and browse them in the app.</p>
         </div>
         <div class="card reveal">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 11-5 5v4h4l5-5"/><path d="m14.5 5.5 4 4"/><path d="M13 7 17 3l4 4-4 4"/><path d="m9 11 4 4"/></svg></div>
-          <h3 data-i18n="f2t">Highlight &amp; annotate</h3>
-          <p data-i18n="f2d">Highlight, underline, or strike through text in four colors. Changes are saved right into the original PDF.</p>
+          <h3>Highlight &amp; annotate</h3>
+          <p>Highlight, underline, or strike through text in four colors. Changes are saved right into the original PDF.</p>
         </div>
         <div class="card reveal">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
-          <h3 data-i18n="f3t">Find it fast</h3>
-          <p data-i18n="f3d">Full-text search with quick jumps between results, plus the table of contents and page thumbnails.</p>
+          <h3>Find it fast</h3>
+          <p>Full-text search with quick jumps between results, plus the table of contents and page thumbnails.</p>
         </div>
         <div class="card reveal">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg></div>
-          <h3 data-i18n="f4t">Pick up where you left off</h3>
-          <p data-i18n="f4d">Paperleaf remembers your page in every document. Bookmark pages and keep favorites close.</p>
+          <h3>Pick up where you left off</h3>
+          <p>Paperleaf remembers your page in every document. Bookmark pages and keep favorites close.</p>
         </div>
         <div class="card reveal">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg></div>
-          <h3 data-i18n="f5t">Comfortable reading</h3>
-          <p data-i18n="f5d">Continuous scroll, page by page, or two-up. Original, Sepia, and Night themes. Tap to hide everything else.</p>
+          <h3>Comfortable reading</h3>
+          <p>Continuous scroll, page by page, or two-up. Original, Sepia, and Night themes. Tap to hide everything else.</p>
         </div>
         <div class="card reveal">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
-          <h3 data-i18n="f6t">The details, handled</h3>
-          <p data-i18n="f6d">Password-protected PDFs, sharing, printing, document info, drag and drop, and keyboard shortcuts.</p>
+          <h3>The details, handled</h3>
+          <p>Password-protected PDFs, sharing, printing, document info, drag and drop, and keyboard shortcuts.</p>
         </div>
       </div>
     </div>
@@ -320,26 +347,26 @@
   <section class="tinted">
     <div class="wrap">
       <div class="row reveal">
-        <div class="media"><div class="phone"><img data-shot="iphone/12-highlighted" data-alt="altHighlight" alt="" loading="lazy"></div></div>
+        <div class="media"><div class="phone"><img src="./img/iphone-en-12-highlighted.jpg" alt="A PDF page with highlighted text" loading="lazy"></div></div>
         <div>
-          <h2 data-i18n="s1t">Mark what matters.</h2>
-          <p data-i18n="s1d">Select text and choose a style. Every highlight is collected in one list, so you can jump back to it later.</p>
+          <h2>Mark what matters.</h2>
+          <p>Select text and choose a style. Every highlight is collected in one list, so you can jump back to it later.</p>
           <ul class="checks">
-            <li data-i18n="s1a">Highlight, underline, and strikethrough</li>
-            <li data-i18n="s1b">Recolor or delete with a tap</li>
-            <li data-i18n="s1c">Saved to the original file, readable in any PDF app</li>
+            <li>Highlight, underline, and strikethrough</li>
+            <li>Recolor or delete with a tap</li>
+            <li>Saved to the original file, readable in any PDF app</li>
           </ul>
         </div>
       </div>
       <div class="row flip reveal">
-        <div class="media"><div class="phone"><img data-shot="iphone/01-recents" data-alt="altRecents" alt="" loading="lazy"></div></div>
+        <div class="media"><div class="phone"><img src="./img/iphone-en-01-recents.jpg" alt="The Recents library screen" loading="lazy"></div></div>
         <div>
-          <h2 data-i18n="s2t">Your library, wherever it lives.</h2>
-          <p data-i18n="s2d">Paperleaf doesn't make copies. It opens your PDFs where they already are and keeps a tidy list of what you've been reading.</p>
+          <h2>Your library, wherever it lives.</h2>
+          <p>Paperleaf doesn't make copies. It opens your PDFs where they already are and keeps a tidy list of what you've been reading.</p>
           <ul class="checks">
-            <li data-i18n="s2a">Recents and favorites at a glance</li>
-            <li data-i18n="s2b">Linked folders from iCloud Drive and more</li>
-            <li data-i18n="s2c">iCloud-only files download automatically</li>
+            <li>Recents and favorites at a glance</li>
+            <li>Linked folders from iCloud Drive and more</li>
+            <li>iCloud-only files download automatically</li>
           </ul>
         </div>
       </div>
@@ -349,13 +376,13 @@
   <section>
     <div class="wrap">
       <div class="head reveal">
-        <h2 data-i18n="themesT">Three ways to read.</h2>
-        <p data-i18n="themesD">Bright paper for the daytime, warm sepia for long sessions, and a dark page for late nights.</p>
+        <h2>Three ways to read.</h2>
+        <p>Bright paper for the daytime, warm sepia for long sessions, and a dark page for late nights.</p>
       </div>
       <div class="themes reveal">
-        <figure><div class="phone"><img data-shot="iphone/09-theme-Original" data-alt="altOriginal" alt="" loading="lazy"></div><figcaption data-i18n="tOriginal">Original</figcaption></figure>
-        <figure><div class="phone"><img data-shot="iphone/09-theme-Sepia" data-alt="altSepia" alt="" loading="lazy"></div><figcaption data-i18n="tSepia">Sepia</figcaption></figure>
-        <figure><div class="phone"><img data-shot="iphone/09-theme-Night" data-alt="altNight" alt="" loading="lazy"></div><figcaption data-i18n="tNight">Night</figcaption></figure>
+        <figure><div class="phone"><img src="./img/iphone-en-09-theme-Original.jpg" alt="Original theme" loading="lazy"></div><figcaption>Original</figcaption></figure>
+        <figure><div class="phone"><img src="./img/iphone-en-09-theme-Sepia.jpg" alt="Sepia theme" loading="lazy"></div><figcaption>Sepia</figcaption></figure>
+        <figure><div class="phone"><img src="./img/iphone-en-09-theme-Night.jpg" alt="Night theme" loading="lazy"></div><figcaption>Night</figcaption></figure>
       </div>
     </div>
   </section>
@@ -363,15 +390,15 @@
   <section class="tinted">
     <div class="wrap">
       <div class="head reveal">
-        <h2 data-i18n="ipadT">Made for iPad, too.</h2>
-        <p data-i18n="ipadD">A big, clear page with the tools tucked out of the way. Works great alongside your other apps.</p>
+        <h2>Made for iPad, too.</h2>
+        <p>A big, clear page with the tools tucked out of the way. Works great alongside your other apps.</p>
       </div>
-      <div class="ipad reveal"><img data-shot="ipad/highlighted" data-alt="altIpad" alt="" loading="lazy"></div>
+      <div class="ipad reveal"><img src="./img/ipad-en-highlighted.jpg" alt="Reading a PDF on iPad" loading="lazy"></div>
       <div class="chips reveal">
-        <span class="chip" data-i18n="c1">Split View &amp; Stage Manager</span>
-        <span class="chip" data-i18n="c2">Drag and drop</span>
-        <span class="chip" data-i18n="c3">Keyboard shortcuts</span>
-        <span class="chip" data-i18n="c4">Two-page spreads</span>
+        <span class="chip">Split View &amp; Stage Manager</span>
+        <span class="chip">Drag and drop</span>
+        <span class="chip">Keyboard shortcuts</span>
+        <span class="chip">Two-page spreads</span>
       </div>
     </div>
   </section>
@@ -379,24 +406,24 @@
   <section id="privacy">
     <div class="wrap">
       <div class="head reveal">
-        <h2 data-i18n="privT">Your documents stay yours.</h2>
-        <p data-i18n="privD">Paperleaf never uploads your PDFs, and there's no account to create.</p>
+        <h2>Your documents stay yours.</h2>
+        <p>Paperleaf never uploads your PDFs, and there's no account to create.</p>
       </div>
       <div class="trio">
         <div class="card reveal">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/><path d="M3 3l18 18"/></svg></div>
-          <h3 data-i18n="p1t">No sign-in</h3>
-          <p data-i18n="p1d">Open the app and start reading. Nothing to register, nothing to remember.</p>
+          <h3>No sign-in</h3>
+          <p>Open the app and start reading. Nothing to register, nothing to remember.</p>
         </div>
         <div class="card reveal">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
-          <h3 data-i18n="p2t">Files stay in place</h3>
-          <p data-i18n="p2d">Your PDFs stay on your device or in iCloud Drive. Reading history is kept only on your device.</p>
+          <h3>Files stay in place</h3>
+          <p>Your PDFs stay on your device or in iCloud Drive. Reading history is kept only on your device.</p>
         </div>
         <div class="card reveal">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H4z"/><path d="M8 20h8M12 16v4"/><path d="M3 3l18 18"/></svg></div>
-          <h3 data-i18n="p3t">No ads while you read</h3>
-          <p data-i18n="p3d">Ads appear only on library screens and never use your document contents.</p>
+          <h3>No ads while you read</h3>
+          <p>Ads appear only on library screens and never use your document contents.</p>
         </div>
       </div>
     </div>
@@ -405,28 +432,28 @@
   <section class="tinted">
     <div class="wrap">
       <div class="head reveal">
-        <h2 data-i18n="priceT">Free to read. One tap to go ad‑free.</h2>
-        <p data-i18n="priceD">Every feature is free. If you'd rather not see ads, remove them once and for all. No subscription.</p>
+        <h2>Free to read. One tap to go ad‑free.</h2>
+        <p>Every feature is free. If you'd rather not see ads, remove them once and for all. No subscription.</p>
       </div>
       <div class="plans">
         <div class="plan reveal">
-          <div class="tag" data-i18n="planFreeTag">Free</div>
-          <h3 data-i18n="planFreeT">Paperleaf</h3>
-          <p class="sub" data-i18n="planFreeD">All reading features included.</p>
+          <div class="tag">Free</div>
+          <h3>Paperleaf</h3>
+          <p class="sub">All reading features included.</p>
           <ul class="checks">
-            <li data-i18n="pf1">Every feature, no limits</li>
-            <li data-i18n="pf2">No ads while reading</li>
-            <li data-i18n="pf3">Small ads on library screens</li>
+            <li>Every feature, no limits</li>
+            <li>No ads while reading</li>
+            <li>Small ads on library screens</li>
           </ul>
         </div>
         <div class="plan featured reveal">
-          <div class="tag" data-i18n="planProTag">One-time purchase</div>
-          <h3 data-i18n="planProT">Remove Ads</h3>
-          <p class="sub" data-i18n="planProD">Pay once, keep it forever.</p>
+          <div class="tag">One-time purchase</div>
+          <h3>Remove Ads</h3>
+          <p class="sub">Pay once, keep it forever.</p>
           <ul class="checks">
-            <li data-i18n="pp1">No ads anywhere in the app</li>
-            <li data-i18n="pp2">Works on all your iPhones and iPads</li>
-            <li data-i18n="pp3">Shareable with Family Sharing</li>
+            <li>No ads anywhere in the app</li>
+            <li>Works on all your iPhones and iPads</li>
+            <li>Shareable with Family Sharing</li>
           </ul>
         </div>
       </div>
@@ -435,13 +462,13 @@
 
   <section class="final">
     <div class="wrap reveal">
-      <img src="img/icon-512.png" alt="" width="96" height="96">
-      <h2 data-i18n="finalT">Start reading with Paperleaf.</h2>
-      <p class="lead" style="margin-left:auto;margin-right:auto" data-i18n="finalD">Free on the App Store for iPhone and iPad.</p>
+      <img src="./img/icon-512.png" alt="" width="96" height="96">
+      <h2>Start reading with Paperleaf.</h2>
+      <p class="lead" style="margin-left:auto;margin-right:auto">Free on the App Store for iPhone and iPad.</p>
       <div class="cta">
         <a class="btn" href="https://apps.apple.com/app/id6849519910">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1zM5 19a1 1 0 1 0 0 2h14a1 1 0 1 0 0-2H5z"/></svg>
-          <span data-i18n="download">Get it on the App Store</span>
+          <span>Get it on the App Store</span>
         </a>
       </div>
     </div>
@@ -452,96 +479,16 @@
   <div class="wrap">
     <span>© 2026 Paperleaf</span>
     <nav>
-      <a href="https://dhhyuk.github.io/paperleaf-support/" data-i18n="navSupport">Support</a>
-      <a href="https://dhhyuk.github.io/paperleaf-support/privacy.html" data-i18n="footPrivacy">Privacy Policy</a>
-      <a href="mailto:sss989870@gmail.com" data-i18n="footContact">Contact</a>
+      <a href="https://dhhyuk.github.io/paperleaf-support/">Support</a>
+      <a href="https://dhhyuk.github.io/paperleaf-support/privacy.html">Privacy Policy</a>
+      <a href="mailto:sss989870@gmail.com">Contact</a>
     </nav>
   </div>
 </footer>
 
 <script>
-const ko = {
-  navFeatures: "기능", navPrivacy: "개인정보", navSupport: "지원",
-  eyebrow: "iPhone·iPad용 PDF 리더",
-  h1: "PDF를 <em>편안하게</em> 읽는 법.",
-  lead: "파일 앱과 iCloud Drive의 PDF를 바로 열고, 중요한 부분에 하이라이트하고, 읽던 곳에서 이어 읽으세요. 로그인도 없고, 읽는 동안엔 광고도 없어요.",
-  download: "App Store에서 받기", learnMore: "기능 살펴보기",
-  metaFree: "무료", metaOS: "iPhone·iPad · iOS 18 이상", metaLang: "17개 언어",
-  opensFrom: "이런 곳의 PDF를 열어요", srcFiles: "파일 앱", srcMail: "메일", srcOther: "다른 저장소 앱",
-  featTitle: "읽는 데 필요한 건 다 있고, 필요 없는 건 없어요.",
-  featSub: "문서를 가운데 두고, 정말 자주 쓰는 도구만 손이 닿는 곳에 두었어요.",
-  f1t: "어디서든 열기", f1d: "파일 앱, iCloud Drive, 다른 저장소의 PDF를 그 자리에서 바로 읽어요. 자주 쓰는 폴더를 연결해 앱 안에서 둘러볼 수 있어요.",
-  f2t: "하이라이트와 메모", f2d: "네 가지 색으로 하이라이트, 밑줄, 취소선을 그어요. 원본 PDF에 그대로 저장돼요.",
-  f3t: "빠르게 찾기", f3d: "본문 전체 검색과 결과 사이 빠른 이동, 목차와 페이지 썸네일까지.",
-  f4t: "읽던 곳에서 이어 읽기", f4d: "문서마다 마지막으로 읽던 페이지를 기억해요. 책갈피와 즐겨찾기로 필요한 걸 가까이 두세요.",
-  f5t: "편안한 읽기", f5d: "이어서 스크롤, 한 페이지씩, 두 페이지 보기. 기본·세피아·야간 테마. 탭 한 번이면 나머지는 사라져요.",
-  f6t: "세세한 것까지", f6d: "암호로 보호된 PDF, 공유, 인쇄, 문서 정보, 드래그 앤 드롭, 키보드 단축키.",
-  s1t: "중요한 부분을 표시하세요.", s1d: "글자를 선택하고 스타일을 고르면 끝. 모든 하이라이트가 한 목록에 모여 있어 나중에 바로 찾아갈 수 있어요.",
-  s1a: "하이라이트, 밑줄, 취소선", s1b: "탭 한 번으로 색 바꾸기와 지우기", s1c: "원본 파일에 저장돼 다른 PDF 앱에서도 보여요",
-  s2t: "문서가 어디에 있든, 내 서재.", s2d: "Paperleaf는 파일을 복사하지 않아요. 원래 있던 자리에서 PDF를 열고, 읽던 문서들을 깔끔하게 정리해 보여 줘요.",
-  s2a: "최근 항목과 즐겨찾기를 한눈에", s2b: "iCloud Drive 등의 폴더 연결", s2c: "iCloud에만 있는 파일은 자동으로 내려받아요",
-  themesT: "세 가지 읽기 테마.", themesD: "낮에는 밝은 종이, 오래 읽을 땐 따뜻한 세피아, 늦은 밤엔 어두운 페이지.",
-  tOriginal: "기본", tSepia: "세피아", tNight: "야간",
-  ipadT: "iPad에서도 잘 맞게.", ipadD: "크고 선명한 페이지, 도구는 방해되지 않게. 다른 앱과 나란히 써도 편해요.",
-  c1: "Split View·스테이지 매니저", c2: "드래그 앤 드롭", c3: "키보드 단축키", c4: "두 페이지 보기",
-  privT: "내 문서는 내 것으로.", privD: "Paperleaf는 PDF를 어디에도 올리지 않고, 만들어야 할 계정도 없어요.",
-  p1t: "로그인 없음", p1d: "앱을 열면 바로 읽기 시작. 가입할 것도, 기억할 것도 없어요.",
-  p2t: "파일은 제자리에", p2d: "PDF는 기기나 iCloud Drive에 그대로 있어요. 읽은 기록은 기기 안에만 저장돼요.",
-  p3t: "읽는 동안 광고 없음", p3d: "광고는 목록 화면에만 나오고, 문서 내용을 광고에 쓰지 않아요.",
-  priceT: "읽는 건 무료. 광고 제거는 한 번에.", priceD: "모든 기능이 무료예요. 광고가 싫다면 한 번 구매로 영원히 없앨 수 있어요. 구독이 아니에요.",
-  planFreeTag: "무료", planFreeT: "Paperleaf", planFreeD: "모든 읽기 기능 포함.",
-  pf1: "모든 기능, 제한 없이", pf2: "읽는 동안 광고 없음", pf3: "목록 화면에 작은 광고",
-  planProTag: "한 번 구매", planProT: "광고 제거", planProD: "한 번 결제하면 계속 유지돼요.",
-  pp1: "앱 어디에도 광고 없음", pp2: "내 모든 iPhone·iPad에서 적용", pp3: "가족 공유 지원",
-  finalT: "Paperleaf로 읽기 시작하세요.", finalD: "iPhone과 iPad용, App Store에서 무료.",
-  footPrivacy: "개인정보 처리방침", footContact: "문의",
-  altHighlight: "PDF에 하이라이트를 표시한 화면", altRecents: "최근 문서 목록 화면", altOriginal: "기본 테마",
-  altSepia: "세피아 테마", altNight: "야간 테마", altIpad: "iPad에서 PDF를 읽는 화면",
-  title: "Paperleaf — iPhone·iPad를 위한 편안한 PDF 리더"
-};
-const enAlt = {
-  altHighlight: "A PDF page with highlighted text", altRecents: "The Recents library screen", altOriginal: "Original theme",
-  altSepia: "Sepia theme", altNight: "Night theme", altIpad: "Reading a PDF on iPad"
-};
-const shots = {
-  "iphone/01-recents": "01-recents", "iphone/12-highlighted": "12-highlighted", "iphone/08-search-result": "08-search-result",
-  "iphone/09-theme-Original": "09-theme-Original", "iphone/09-theme-Sepia": "09-theme-Sepia", "iphone/09-theme-Night": "09-theme-Night",
-  "ipad/highlighted": "highlighted"
-};
-const originals = new Map();
-document.querySelectorAll("[data-i18n]").forEach(el => originals.set(el, el.textContent));
-document.querySelectorAll("[data-i18n-html]").forEach(el => originals.set(el, el.innerHTML));
-const originalTitle = document.title;
-
-function apply(lang) {
-  document.documentElement.lang = lang;
-  document.querySelectorAll("[data-i18n]").forEach(el => {
-    el.textContent = lang === "ko" ? (ko[el.dataset.i18n] ?? originals.get(el)) : originals.get(el);
-  });
-  document.querySelectorAll("[data-i18n-html]").forEach(el => {
-    el.innerHTML = lang === "ko" ? (ko[el.dataset.i18nHtml] ?? originals.get(el)) : originals.get(el);
-  });
-  document.querySelectorAll("img[data-shot]").forEach(img => {
-    const [device] = img.dataset.shot.split("/");
-    img.src = `img/${device}-${lang}-${shots[img.dataset.shot]}.jpg`;
-    if (img.dataset.alt) img.alt = (lang === "ko" ? ko : enAlt)[img.dataset.alt];
-  });
-  document.title = lang === "ko" ? ko.title : originalTitle;
-  document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
-}
-
-const params = new URLSearchParams(location.search);
-let lang = params.get("lang") || localStorage.getItem("lang") || ((navigator.language || "en").toLowerCase().startsWith("ko") ? "ko" : "en");
-if (lang !== "ko") lang = "en";
-apply(lang);
-document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => {
-  localStorage.setItem("lang", b.dataset.lang);
-  apply(b.dataset.lang);
-}));
-
 const header = document.querySelector("header");
 addEventListener("scroll", () => header.classList.toggle("scrolled", scrollY > 8), { passive: true });
-
 const io = new IntersectionObserver(entries => entries.forEach(e => {
   if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
 }), { rootMargin: "0px 0px -8% 0px" });
